@@ -1,6 +1,6 @@
 # REQ-T99-005: Web storefront foundation
 
-Status: NOT_STARTED (implementation proposed in draft PR; pending register update and review)
+Status: PARTIAL (draft PR #7; not ready to merge)
 
 ## Scope
 
@@ -8,19 +8,21 @@ Build a separate React/TypeScript storefront under `web/` while keeping Android 
 
 ## Acceptance
 
-- Web app builds with TypeScript strict mode and Vite.
-- Responsive product listing, search, cart quantities, BDT formatting, English/Bangla interface toggle.
-- Clear preview notice; no credentials, customer data, production APIs, checkout, or payment.
-- Reviewed requirement-register amendment and passing web CI are prerequisites to merge.
+- [x] React/TypeScript/Vite source and responsive catalog/cart prototype committed (`web/`).
+- [x] No credentials, customer data, production APIs, checkout, or payment.
+- [x] Web PR workflow added (`.github/workflows/web.yml`), with typecheck, smoke checks, and build. Execution not yet verified.
+- [ ] Lockfile committed and workflow switched to `npm ci`.
+- [ ] Independent browser, accessibility, and mobile viewport tests.
+- [ ] Passing GitHub web and Android checks.
+- [ ] Requirement register amended before merge.
 
 ## Later milestones (separate PRs)
 
 1. Product data contract, backend RLS and safe staging fixtures.
-2. Web CI with locked dependencies and tests.
-3. Real catalog and images.
-4. Authentication and persistent cart.
-5. Server-validated checkout, inventory concurrency and idempotency.
-6. Order history, administration and localization quality.
-7. Security review, accessibility testing, staging and production deployment.
+2. Real catalog and images.
+3. Authentication and persistent cart.
+4. Server-validated checkout, inventory concurrency and idempotency.
+5. Order history, administration and localization quality.
+6. Security review, accessibility testing, staging and production deployment.
 
 Do not reinterpret preview-only REQ-T99-001/002 as permission to deploy live services. They require explicit amendment before production work.
