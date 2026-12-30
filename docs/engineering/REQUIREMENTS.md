@@ -100,6 +100,19 @@ Bot or publish branches (left untouched on purpose):
 - **Evidence:** README Build section.
 - **Stop rule:** Do not add a wrapper, bump AGP, or switch the app to Kotlin or Flutter in a fix branch.
 
+### REQ-T99-005 — Shop search and product-name language switch
+
+- **Status:** `OPEN`
+- **Priority:** P1
+- **Statement:** The shop shall let shoppers filter the loaded product catalog by English or Bangla product name and switch the displayed product name between English and Bangla.
+- **Rationale:** These controls improve product discovery in the Bangladesh COD preview while keeping the existing partial-localization scope explicit.
+- **Acceptance:**
+  - [x] Search matches case-insensitive substrings in either the English or Bangla product name and updates the visible products as the query changes.
+  - [x] The language control switches the displayed product name and search hint while retaining the current query.
+  - [x] Empty-catalog and no-match states are shown in the selected language.
+- **Evidence:** `app/src/main/java/bd/trend99/app/MainActivity.java`, `shop()` and `renderShopProducts(String)`.
+- **Stop rule:** This requirement covers only shop search and product-name presentation. It does not claim full Bangla localization or translate checkout, account, cart, or order flows.
+
 ## Toolchain — what is allowed to touch this repository
 
 These tools are connected to the owner. They are not all in scope here.
